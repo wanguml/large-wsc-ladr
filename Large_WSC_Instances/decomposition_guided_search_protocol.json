@@ -1,0 +1,64 @@
+{
+  "protocol_id": "large-wsc-decomposition-guided-search-v2",
+  "created_date": "2026-11-29",
+  "objective": "measure whether an accepted LLM refinement of an LP-guided decomposition improves a subsequent local LNS or restricted-ILP continuation under the same local continuation-time allowance, while separately reporting the latency and cost of all calls used to select the refined decomposition",
+  "continuation_seconds": 600,
+  "llm_latency_counts_against_continuation_seconds": false,
+  "threads": 4,
+  "master_pool_size": 100000,
+  "repair_pool_size": 100000,
+  "lns_neighborhood_count": 3,
+  "lns_neighborhood_seconds": 180,
+  "lns_destroy_fraction": 0.7,
+  "lns_seed": 1,
+  "instances": [
+    {
+      "name": "rail2536",
+      "lp_result": "experiments/results/railway_full_lp/rail2536_colgen_t180.json",
+      "original_decomposition": "experiments/results/large_wsc_panel_full_lp_v2/baseline/rail2536/result.json",
+      "refined_decomposition": "experiments/results/large_wsc_panel_full_lp_v2/refined/r02/rail2536/result.json",
+      "llm_response": "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2536/r02.json",
+      "llm_responses": [
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2536/r01.json",
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2536/r02.json",
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2536/r03.json"
+      ]
+    },
+    {
+      "name": "rail2586",
+      "lp_result": "experiments/results/railway_full_lp/rail2586_colgen_t180.json",
+      "original_decomposition": "experiments/results/large_wsc_panel_full_lp_v2/baseline/rail2586/result.json",
+      "refined_decomposition": "experiments/results/large_wsc_panel_full_lp_v2/refined/r02/rail2586/result.json",
+      "llm_response": "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2586/r02.json",
+      "llm_responses": [
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2586/r01.json",
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2586/r02.json",
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2586/r03.json"
+      ]
+    },
+    {
+      "name": "rail4284",
+      "lp_result": "experiments/results/railway_full_lp/rail4284_colgen_t180.json",
+      "original_decomposition": "experiments/results/large_wsc_panel_full_lp_v2/baseline/rail4284/result.json",
+      "refined_decomposition": "experiments/results/large_wsc_panel_full_lp_v2/refined/r02/rail4284/result.json",
+      "llm_response": "experiments/results/large_wsc_panel_full_lp_v2/responses/rail4284/r02.json",
+      "llm_responses": [
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail4284/r01.json",
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail4284/r02.json",
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail4284/r03.json"
+      ]
+    },
+    {
+      "name": "rail4872",
+      "lp_result": "experiments/results/railway_full_lp/rail4872_colgen_t180.json",
+      "original_decomposition": "experiments/results/large_wsc_panel_full_lp_v2/baseline/rail4872/result.json",
+      "refined_decomposition": "experiments/results/large_wsc_panel_full_lp_v2/refined/r03/rail4872/result.json",
+      "llm_response": "experiments/results/large_wsc_panel_full_lp_v2/responses/rail4872/r03.json",
+      "llm_responses": [
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail4872/r01.json",
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail4872/r02.json",
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail4872/r03.json"
+      ]
+    }
+  ]
+}

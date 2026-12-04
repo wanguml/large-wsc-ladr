@@ -1,0 +1,28 @@
+{
+  "block": 94,
+  "target_rows_one_based": [
+    359,
+    360,
+    361,
+    362,
+    1344
+  ],
+  "candidate_pool_size": 15,
+  "all_intersecting_candidates": 15,
+  "time_limit_seconds": 6.055432511027257,
+  "solve_seconds": 0.00020612496882677078,
+  "highs_status": "HighsStatus.kOk",
+  "model_status": "Optimal",
+  "dual_bound": 3.0,
+  "greedy_weight": 3.0,
+  "solver_weight": 3.0,
+  "incumbent_source": "weighted-greedy-rd",
+  "incumbent_weight": 3.0,
+  "incumbent_sets_one_based": [
+    915851,
+    915979
+  ],
+  "incumbent_covers_target": true,
+  "instance_sha256": "e40afc2e11ad8ab8cb7308b242ef23fe750a42a60920fab4cdf9a7a8db32b3a5",
+  "candidate_pool_sha256": "5a5c4ea7ab809cfeea086db3066a1f7f431c2016d40cf24dd942eebe61beb86a"
+}

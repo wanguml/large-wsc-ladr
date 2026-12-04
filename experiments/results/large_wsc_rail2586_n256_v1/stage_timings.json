@@ -1,0 +1,27 @@
+[
+  {
+    "stage": "evaluate-r01",
+    "wall_seconds": 21.299529042094946,
+    "return_code": 0
+  },
+  {
+    "stage": "evaluate-r02",
+    "wall_seconds": 18.849573332816362,
+    "return_code": 0
+  },
+  {
+    "stage": "evaluate-r03",
+    "wall_seconds": 22.740484417416155,
+    "return_code": 0
+  },
+  {
+    "stage": "continuation-original",
+    "wall_seconds": 601.6282223751768,
+    "return_code": 0
+  },
+  {
+    "stage": "continuation-refined",
+    "wall_seconds": 603.9033236661926,
+    "return_code": 0
+  }
+]

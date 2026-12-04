@@ -1,0 +1,22 @@
+{
+  "protocol_id": "large-wsc-best-incumbent-long-rail4284-lns30-v1",
+  "created_date": "2026-12-01",
+  "purpose": "test a more LNS-intensive allocation on rail4284 after the final neighborhood of the preceding run improved the incumbent while the subsequent 50-minute RILP did not",
+  "instance": "rail4284",
+  "incumbent": "experiments/results/large_wsc_best_incumbent_long_v1/rail4284_lns600_rilp3000_pool250k.json",
+  "incumbent_weight": 1078,
+  "lp_result": "experiments/results/railway_full_lp/rail4284_colgen_t180.json",
+  "mode": "lns-then-master",
+  "deadline_seconds": 3600,
+  "lns_seconds": 1800,
+  "rilp_seconds": 1800,
+  "master_pool_size": 250000,
+  "repair_pool_size": 250000,
+  "lns_neighborhood_count": 6,
+  "lns_neighborhood_seconds": 300,
+  "lns_destroy_size": 511,
+  "lns_seed": 2,
+  "threads": 4,
+  "output": "experiments/results/large_wsc_best_incumbent_long_v1/rail4284_lns1800_rilp1800_pool250k_seed2.json",
+  "llm_calls": 0
+}

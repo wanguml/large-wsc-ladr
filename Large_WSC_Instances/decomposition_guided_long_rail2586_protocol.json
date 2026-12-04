@@ -1,0 +1,29 @@
+{
+  "protocol_id": "large-wsc-decomposition-guided-long-rail2586-v1",
+  "created_date": "2026-12-01",
+  "objective": "test the original and accepted LLM-refined rail2586 decompositions under a predeclared 1800-second matched continuation: LNS receives 300 seconds and RILP receives the remaining 1500 seconds over an enlarged ranked pool",
+  "continuation_seconds": 1800,
+  "hybrid_rilp_seconds": 1500,
+  "llm_latency_counts_against_continuation_seconds": false,
+  "threads": 4,
+  "master_pool_size": 200000,
+  "repair_pool_size": 200000,
+  "lns_neighborhood_count": 3,
+  "lns_neighborhood_seconds": 100,
+  "lns_destroy_fraction": 0.7,
+  "lns_seed": 1,
+  "instances": [
+    {
+      "name": "rail2586",
+      "lp_result": "experiments/results/railway_full_lp/rail2586_colgen_t180.json",
+      "original_decomposition": "experiments/results/large_wsc_panel_full_lp_v2/baseline/rail2586/result.json",
+      "refined_decomposition": "experiments/results/large_wsc_panel_full_lp_v2/refined/r02/rail2586/result.json",
+      "llm_response": "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2586/r02.json",
+      "llm_responses": [
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2586/r01.json",
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2586/r02.json",
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2586/r03.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "study": "large-wsc-crossing-set-prompt-portfolio-v1",
+  "instance": "rail4284",
+  "k": 500,
+  "repetition": 1,
+  "provider": "claude-code",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "prompt_path": "experiments/results/large_wsc_k_sensitivity_v1/rail4284/partition_prompt_k500.txt",
+  "prompt_sha256": "ab788ec6677238db8d2b7bb28d0ccfef85170fcd9dbeba7a5434856f8c41de8e",
+  "ok": true,
+  "timed_out": false,
+  "wall_seconds": 48.66741112433374,
+  "return_code": 0,
+  "error": null,
+  "response": "```json\n{\"moves\":[{\"element\":1996,\"from\":73,\"to\":147},{\"element\":4009,\"from\":11,\"to\":120},{\"element\":4179,\"from\":17,\"to\":119},{\"element\":3668,\"from\":7,\"to\":180},{\"element\":4099,\"from\":7,\"to\":180},{\"element\":1540,\"from\":101,\"to\":178},{\"element\":1497,\"from\":101,\"to\":178},{\"element\":1501,\"from\":101,\"to\":178},{\"element\":2806,\"from\":24,\"to\":178},{\"element\":4006,\"from\":44,\"to\":162},{\"element\":4007,\"from\":44,\"to\":162},{\"element\":4049,\"from\":44,\"to\":162},{\"element\":3956,\"from\":44,\"to\":162},{\"element\":1037,\"from\":77,\"to\":121},{\"element\":4138,\"from\":83,\"to\":121},{\"element\":1578,\"from\":40,\"to\":153},{\"element\":3295,\"from\":45,\"to\":170}]}\n```",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 42884,
+    "cache_read_input_tokens": 2303,
+    "output_tokens": 5533,
+    "output_tokens_details": {
+      "thinking_tokens": 5229
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 42884,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 5533,
+        "cache_read_input_tokens": 2303,
+        "cache_creation_input_tokens": 42884,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 42884
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 5533,
+      "cacheReadInputTokens": 2303,
+      "cacheCreationInputTokens": 42884,
+      "webSearchRequests": 0,
+      "costUSD": 0.45420059999999995,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 5229,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 42884,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "reported_cost_usd": 0.45420059999999995
+}

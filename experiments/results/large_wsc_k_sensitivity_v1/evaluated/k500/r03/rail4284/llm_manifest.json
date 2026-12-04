@@ -1,0 +1,12 @@
+{
+  "response_format": {
+    "sets": [
+      "one-based original candidate-set indices"
+    ]
+  },
+  "response_directory": "./experiments/results/large_wsc_k_sensitivity_v1/evaluated/k500/r03/rail4284/responses",
+  "eligible_block_count": 0,
+  "ineligible_block_count": 198,
+  "ineligibility_rule": "Do not query an LLM when HiGHS proved optimality over the local candidate pool and the prompt contains no candidates outside that pool.",
+  "blocks": []
+}

@@ -1,0 +1,7 @@
+{
+  "instance": "rail2586",
+  "k": 1000,
+  "repetition": 1,
+  "evaluation_wall_seconds": 18.3627208750695,
+  "result": "experiments/results/large_wsc_k_sensitivity_v1/evaluated/k1000/r01/rail2586/result.json"
+}

@@ -1,0 +1,52 @@
+{
+  "protocol_id": "large-wsc-rail2586-n64-v1",
+  "specified_date": "2026-12-03",
+  "objective": "Test n_max=64 on rail2586, changing only the element cap relative to the n_max=256 study; retain the 200-second LNS / 400-second RILP schedule, fixed candidate caps, K=200, and three Opus 5.5 high queries.",
+  "control_protocol": "Large_WSC_Instances/panel_protocol_full_lp.json",
+  "comparison_results": "experiments/results/large_wsc_decomposition_guided_reverse_hybrid_v1/summary_reverse-hybrid.json",
+  "additional_comparison_results": "experiments/results/large_wsc_rail2586_n256_v1/summary.json",
+  "instances": [
+    {
+      "name": "rail2586",
+      "lp_result": "experiments/results/railway_full_lp_certified/rail2586_colgen_t1800.json",
+      "continuation_lp_result": "experiments/results/railway_full_lp/rail2586_colgen_t180.json",
+      "global_incumbent": "experiments/results/railway_milp/rail2586_highs_warm_t60.json"
+    }
+  ],
+  "partition_repetitions": 3,
+  "oracle": {
+    "provider": "claude-code",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "same_initial_prompt_for_every_repetition": true
+  },
+  "parameters": {
+    "max_block_elements": 64,
+    "max_raw_candidates": 75000,
+    "max_local_candidates": 25000,
+    "max_prompt_candidates": 3000,
+    "prompt_token_budget": 100000,
+    "characters_per_token": 1.7,
+    "total_deadline_seconds": 7200,
+    "partition_reserve_seconds": 120,
+    "global_reserve_seconds": 300,
+    "llm_fraction": 0.6,
+    "minimum_stage_seconds": 5,
+    "threads": 2
+  },
+  "crossing_set_summaries": 200,
+  "continuation": {
+    "continuation_seconds": 600,
+    "hybrid_rilp_seconds": 400,
+    "llm_latency_counts_against_continuation_seconds": false,
+    "threads": 4,
+    "master_pool_size": 100000,
+    "repair_pool_size": 100000,
+    "lns_neighborhood_count": 3,
+    "lns_neighborhood_seconds": 180,
+    "lns_destroy_fraction": 0.7,
+    "lns_seed": 1
+  },
+  "selection": "Select the lightest verified assembled cover among the initial decomposition and all three evaluated proposals; break ties in favor of the initial cover, then the earlier query. Never use a supplied global incumbent as a continuation starting cover.",
+  "accounting": "Report actual block sizes and candidate counts. Charge all calls, including failed and non-improving calls. Report preparation, evaluation, LLM latency, and continuation separately. The inherited 7200-second cap is a safety limit, not a claimed runtime. Compare 300/300-second allocations separately using saved covers, not as part of this block-size change."
+}

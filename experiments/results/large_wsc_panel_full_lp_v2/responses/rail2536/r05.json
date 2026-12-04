@@ -1,0 +1,97 @@
+{
+  "moves": [
+    {
+      "element": 1370,
+      "from": 56,
+      "to": 84
+    },
+    {
+      "element": 92,
+      "from": 55,
+      "to": 93
+    },
+    {
+      "element": 405,
+      "from": 33,
+      "to": 93
+    },
+    {
+      "element": 738,
+      "from": 8,
+      "to": 83
+    },
+    {
+      "element": 726,
+      "from": 79,
+      "to": 110
+    },
+    {
+      "element": 313,
+      "from": 30,
+      "to": 102
+    },
+    {
+      "element": 2051,
+      "from": 45,
+      "to": 103
+    }
+  ],
+  "_call": {
+    "record": "experiments/results/large_wsc_panel_full_lp_v2/call_records/rail2536/r05.json",
+    "prompt_sha256": "ee29e8c1a3d5547bf236a81ed383efcc29a1e81016ac8106c342ef5824bf3df7",
+    "wall_seconds": 81.68878449965268,
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 23798,
+      "output_tokens": 9108,
+      "output_tokens_details": {
+        "thinking_tokens": 8984
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 9108,
+          "cache_read_input_tokens": 23798,
+          "cache_creation_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "model_usage": {
+      "claude-opus-5-5": {
+        "inputTokens": 2,
+        "outputTokens": 9108,
+        "cacheReadInputTokens": 23798,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.1869276,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 8984,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-opus-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "reported_cost_usd": 0.1869276
+  }
+}

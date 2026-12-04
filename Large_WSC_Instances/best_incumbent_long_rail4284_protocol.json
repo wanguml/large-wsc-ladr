@@ -1,0 +1,22 @@
+{
+  "protocol_id": "large-wsc-best-incumbent-long-rail4284-v1",
+  "created_date": "2026-12-01",
+  "purpose": "seek a verified rail4284 cover lighter than the published 2019 reference value 1062, starting from the strongest previously verified incumbent",
+  "instance": "rail4284",
+  "incumbent": "experiments/results/large_wsc_final_cover_llm_v1/classical/lns/seed1/rail4284.json",
+  "incumbent_weight": 1081,
+  "lp_result": "experiments/results/railway_full_lp/rail4284_colgen_t180.json",
+  "mode": "lns-then-master",
+  "deadline_seconds": 3600,
+  "lns_seconds": 600,
+  "rilp_seconds": 3000,
+  "master_pool_size": 250000,
+  "repair_pool_size": 250000,
+  "lns_neighborhood_count": 3,
+  "lns_neighborhood_seconds": 200,
+  "lns_destroy_size": 514,
+  "lns_seed": 1,
+  "threads": 4,
+  "output": "experiments/results/large_wsc_best_incumbent_long_v1/rail4284_lns600_rilp3000_pool250k.json",
+  "llm_calls": 0
+}

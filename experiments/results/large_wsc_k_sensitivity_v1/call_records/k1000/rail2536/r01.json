@@ -1,0 +1,70 @@
+{
+  "study": "large-wsc-crossing-set-cap-sensitivity-v1",
+  "instance": "rail2536",
+  "k": 1000,
+  "repetition": 1,
+  "provider": "claude-code",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "prompt_path": "experiments/results/large_wsc_k_sensitivity_v1/rail2536/partition_prompt_k1000.txt",
+  "prompt_sha256": "db39efcd8a85515e0fae126a7f0695f533059cabd580c47abe3e0084fdbc9b1e",
+  "ok": true,
+  "timed_out": false,
+  "wall_seconds": 241.28397941589355,
+  "return_code": 0,
+  "error": null,
+  "response": "{\"moves\":[{\"element\":2384,\"from\":26,\"to\":107},{\"element\":1680,\"from\":17,\"to\":107},{\"element\":2116,\"from\":47,\"to\":106},{\"element\":2481,\"from\":47,\"to\":109},{\"element\":726,\"from\":79,\"to\":110},{\"element\":313,\"from\":30,\"to\":102},{\"element\":405,\"from\":33,\"to\":93},{\"element\":567,\"from\":17,\"to\":75},{\"element\":1177,\"from\":51,\"to\":117},{\"element\":83,\"from\":35,\"to\":124}]}",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 43549,
+    "cache_read_input_tokens": 2303,
+    "output_tokens": 27064,
+    "output_tokens_details": {
+      "thinking_tokens": 26889
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 43549,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 27064,
+        "cache_read_input_tokens": 2303,
+        "cache_creation_input_tokens": 43549,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 43549
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 27064,
+      "cacheReadInputTokens": 2303,
+      "cacheCreationInputTokens": 43549,
+      "webSearchRequests": 0,
+      "costUSD": 0.8901406000000001,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 26889,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 43549,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "reported_cost_usd": 0.8901406000000001
+}

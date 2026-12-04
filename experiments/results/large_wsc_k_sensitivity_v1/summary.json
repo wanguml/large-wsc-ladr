@@ -1,0 +1,177 @@
+[
+  {
+    "instance": "rail507",
+    "k_requested": 200,
+    "crossing_sets_included": 191,
+    "characters": 12692,
+    "estimated_tokens": 7466,
+    "prompt_sha256": "4be57f4abd1f2f50452aae9a4cfa148f54db6d062a480a1dc82ba11b926d6e38",
+    "matches_frozen_k200": true
+  },
+  {
+    "instance": "rail507",
+    "k_requested": 500,
+    "crossing_sets_included": 191,
+    "characters": 12692,
+    "estimated_tokens": 7466,
+    "prompt_sha256": "4be57f4abd1f2f50452aae9a4cfa148f54db6d062a480a1dc82ba11b926d6e38"
+  },
+  {
+    "instance": "rail507",
+    "k_requested": 1000,
+    "crossing_sets_included": 191,
+    "characters": 12692,
+    "estimated_tokens": 7466,
+    "prompt_sha256": "4be57f4abd1f2f50452aae9a4cfa148f54db6d062a480a1dc82ba11b926d6e38"
+  },
+  {
+    "instance": "rail516",
+    "k_requested": 200,
+    "crossing_sets_included": 95,
+    "characters": 8535,
+    "estimated_tokens": 5021,
+    "prompt_sha256": "0930905f12e6f76d165252a3be89b786349b97a180ba55bcec40931fd432dc56",
+    "matches_frozen_k200": true
+  },
+  {
+    "instance": "rail516",
+    "k_requested": 500,
+    "crossing_sets_included": 95,
+    "characters": 8535,
+    "estimated_tokens": 5021,
+    "prompt_sha256": "0930905f12e6f76d165252a3be89b786349b97a180ba55bcec40931fd432dc56"
+  },
+  {
+    "instance": "rail516",
+    "k_requested": 1000,
+    "crossing_sets_included": 95,
+    "characters": 8535,
+    "estimated_tokens": 5021,
+    "prompt_sha256": "0930905f12e6f76d165252a3be89b786349b97a180ba55bcec40931fd432dc56"
+  },
+  {
+    "instance": "rail582",
+    "k_requested": 200,
+    "crossing_sets_included": 195,
+    "characters": 12953,
+    "estimated_tokens": 7620,
+    "prompt_sha256": "36edb9a199bdaa503ed9e14a2696204a82d89fefbd63c91167451d9b1673b204",
+    "matches_frozen_k200": true
+  },
+  {
+    "instance": "rail582",
+    "k_requested": 500,
+    "crossing_sets_included": 195,
+    "characters": 12953,
+    "estimated_tokens": 7620,
+    "prompt_sha256": "36edb9a199bdaa503ed9e14a2696204a82d89fefbd63c91167451d9b1673b204"
+  },
+  {
+    "instance": "rail582",
+    "k_requested": 1000,
+    "crossing_sets_included": 195,
+    "characters": 12953,
+    "estimated_tokens": 7620,
+    "prompt_sha256": "36edb9a199bdaa503ed9e14a2696204a82d89fefbd63c91167451d9b1673b204"
+  },
+  {
+    "instance": "rail2536",
+    "k_requested": 200,
+    "crossing_sets_included": 200,
+    "characters": 35208,
+    "estimated_tokens": 20711,
+    "prompt_sha256": "ee29e8c1a3d5547bf236a81ed383efcc29a1e81016ac8106c342ef5824bf3df7",
+    "matches_frozen_k200": true
+  },
+  {
+    "instance": "rail2536",
+    "k_requested": 500,
+    "crossing_sets_included": 500,
+    "characters": 56362,
+    "estimated_tokens": 33155,
+    "prompt_sha256": "aab77ab695737f326766a83aea26f2ef180e81d694321edc1cbf22c0e097a554"
+  },
+  {
+    "instance": "rail2536",
+    "k_requested": 1000,
+    "crossing_sets_included": 754,
+    "characters": 73801,
+    "estimated_tokens": 43413,
+    "prompt_sha256": "db39efcd8a85515e0fae126a7f0695f533059cabd580c47abe3e0084fdbc9b1e"
+  },
+  {
+    "instance": "rail2586",
+    "k_requested": 200,
+    "crossing_sets_included": 200,
+    "characters": 32768,
+    "estimated_tokens": 19276,
+    "prompt_sha256": "e63488b04ff03cfcc5737457ceb430bb09a55cef883cd1b25cc99c7ca0bcf9cf",
+    "matches_frozen_k200": true
+  },
+  {
+    "instance": "rail2586",
+    "k_requested": 500,
+    "crossing_sets_included": 500,
+    "characters": 48735,
+    "estimated_tokens": 28668,
+    "prompt_sha256": "d2df48d6f269b51df8107b39c8acf01d9b964661c7b9b67c415fb583e7224186"
+  },
+  {
+    "instance": "rail2586",
+    "k_requested": 1000,
+    "crossing_sets_included": 1000,
+    "characters": 75778,
+    "estimated_tokens": 44576,
+    "prompt_sha256": "627ca5ba44cf2097802d40ebcbf017a0cce4ec2ea85eb2648dfd5aff19baca5a"
+  },
+  {
+    "instance": "rail4284",
+    "k_requested": 200,
+    "crossing_sets_included": 200,
+    "characters": 50870,
+    "estimated_tokens": 29924,
+    "prompt_sha256": "b5a85ac97b8cc638ac2545f20a96b69e30ad5d1b5a16976cb550123782f1e611",
+    "matches_frozen_k200": true
+  },
+  {
+    "instance": "rail4284",
+    "k_requested": 500,
+    "crossing_sets_included": 500,
+    "characters": 72387,
+    "estimated_tokens": 42581,
+    "prompt_sha256": "ab788ec6677238db8d2b7bb28d0ccfef85170fcd9dbeba7a5434856f8c41de8e"
+  },
+  {
+    "instance": "rail4284",
+    "k_requested": 1000,
+    "crossing_sets_included": 1000,
+    "characters": 109268,
+    "estimated_tokens": 64276,
+    "prompt_sha256": "e66809d5a6f48516d006ee2d49d30d0e7e18c56cac8af6872818f71b0fded8b4"
+  },
+  {
+    "instance": "rail4872",
+    "k_requested": 200,
+    "crossing_sets_included": 200,
+    "characters": 54464,
+    "estimated_tokens": 32038,
+    "prompt_sha256": "cb5c2a87a11b33c2c4d8b0d7f3ce803147b7382e28ebe4a659d19201b0c87413",
+    "matches_frozen_k200": true
+  },
+  {
+    "instance": "rail4872",
+    "k_requested": 500,
+    "crossing_sets_included": 500,
+    "characters": 72694,
+    "estimated_tokens": 42762,
+    "prompt_sha256": "72f57f4e8931a1981fdd7c15fc3d17a08a133fbb01c64c09a24e49074dc3d9a7"
+  },
+  {
+    "instance": "rail4872",
+    "k_requested": 1000,
+    "crossing_sets_included": 1000,
+    "characters": 103802,
+    "estimated_tokens": 61060,
+    "prompt_sha256": "9e8f7ef0dab6a8d15a056428fa5549f271cbb6b2d2a73795063dec3dd8a045e0"
+  }
+]

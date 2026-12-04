@@ -1,0 +1,177 @@
+{
+  "moves": [
+    {
+      "element": 4783,
+      "from": 35,
+      "to": 241
+    },
+    {
+      "element": 4833,
+      "from": 158,
+      "to": 264
+    },
+    {
+      "element": 4676,
+      "from": 2,
+      "to": 141
+    },
+    {
+      "element": 134,
+      "from": 2,
+      "to": 197
+    },
+    {
+      "element": 1581,
+      "from": 11,
+      "to": 197
+    },
+    {
+      "element": 282,
+      "from": 11,
+      "to": 205
+    },
+    {
+      "element": 2479,
+      "from": 11,
+      "to": 142
+    },
+    {
+      "element": 4651,
+      "from": 11,
+      "to": 142
+    },
+    {
+      "element": 2747,
+      "from": 141,
+      "to": 11
+    },
+    {
+      "element": 150,
+      "from": 66,
+      "to": 239
+    },
+    {
+      "element": 1850,
+      "from": 11,
+      "to": 66
+    },
+    {
+      "element": 1579,
+      "from": 27,
+      "to": 231
+    },
+    {
+      "element": 1182,
+      "from": 54,
+      "to": 199
+    },
+    {
+      "element": 3467,
+      "from": 10,
+      "to": 54
+    },
+    {
+      "element": 3531,
+      "from": 67,
+      "to": 238
+    },
+    {
+      "element": 4163,
+      "from": 29,
+      "to": 236
+    },
+    {
+      "element": 244,
+      "from": 75,
+      "to": 179
+    },
+    {
+      "element": 229,
+      "from": 9,
+      "to": 113
+    },
+    {
+      "element": 271,
+      "from": 24,
+      "to": 235
+    },
+    {
+      "element": 4748,
+      "from": 35,
+      "to": 162
+    },
+    {
+      "element": 1443,
+      "from": 6,
+      "to": 45
+    },
+    {
+      "element": 2464,
+      "from": 163,
+      "to": 223
+    },
+    {
+      "element": 801,
+      "from": 41,
+      "to": 288
+    }
+  ],
+  "_call": {
+    "record": "experiments/results/large_wsc_k_sensitivity_v1/call_records/k500/rail4872/r02.json",
+    "prompt_sha256": "72f57f4e8931a1981fdd7c15fc3d17a08a133fbb01c64c09a24e49074dc3d9a7",
+    "wall_seconds": 119.93985295947641,
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 44932,
+      "output_tokens": 13541,
+      "output_tokens_details": {
+        "thinking_tokens": 13142
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 13541,
+          "cache_read_input_tokens": 44932,
+          "cache_creation_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "model_usage": {
+      "claude-opus-5-5": {
+        "inputTokens": 2,
+        "outputTokens": 13541,
+        "cacheReadInputTokens": 44932,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.2798144,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 13142,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-opus-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "reported_cost_usd": 0.2798144
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "moves": [
+    {
+      "element": 4783,
+      "from": 35,
+      "to": 241
+    },
+    {
+      "element": 282,
+      "from": 11,
+      "to": 205
+    },
+    {
+      "element": 2479,
+      "from": 11,
+      "to": 142
+    },
+    {
+      "element": 4651,
+      "from": 11,
+      "to": 142
+    },
+    {
+      "element": 150,
+      "from": 66,
+      "to": 239
+    },
+    {
+      "element": 1850,
+      "from": 11,
+      "to": 66
+    },
+    {
+      "element": 1579,
+      "from": 27,
+      "to": 231
+    },
+    {
+      "element": 1182,
+      "from": 54,
+      "to": 199
+    },
+    {
+      "element": 134,
+      "from": 2,
+      "to": 197
+    },
+    {
+      "element": 1581,
+      "from": 11,
+      "to": 197
+    },
+    {
+      "element": 3531,
+      "from": 67,
+      "to": 238
+    },
+    {
+      "element": 3363,
+      "from": 111,
+      "to": 188
+    },
+    {
+      "element": 2692,
+      "from": 95,
+      "to": 259
+    },
+    {
+      "element": 1922,
+      "from": 28,
+      "to": 259
+    },
+    {
+      "element": 1982,
+      "from": 28,
+      "to": 95
+    },
+    {
+      "element": 4163,
+      "from": 29,
+      "to": 236
+    },
+    {
+      "element": 244,
+      "from": 75,
+      "to": 179
+    },
+    {
+      "element": 268,
+      "from": 20,
+      "to": 75
+    },
+    {
+      "element": 229,
+      "from": 9,
+      "to": 113
+    },
+    {
+      "element": 271,
+      "from": 24,
+      "to": 235
+    },
+    {
+      "element": 2595,
+      "from": 16,
+      "to": 24
+    },
+    {
+      "element": 4748,
+      "from": 35,
+      "to": 162
+    },
+    {
+      "element": 196,
+      "from": 2,
+      "to": 141
+    },
+    {
+      "element": 4676,
+      "from": 2,
+      "to": 141
+    },
+    {
+      "element": 1252,
+      "from": 31,
+      "to": 206
+    },
+    {
+      "element": 4675,
+      "from": 2,
+      "to": 31
+    },
+    {
+      "element": 3467,
+      "from": 10,
+      "to": 54
+    },
+    {
+      "element": 4680,
+      "from": 1,
+      "to": 204
+    },
+    {
+      "element": 4681,
+      "from": 1,
+      "to": 204
+    },
+    {
+      "element": 4682,
+      "from": 1,
+      "to": 204
+    },
+    {
+      "element": 4683,
+      "from": 1,
+      "to": 204
+    },
+    {
+      "element": 436,
+      "from": 65,
+      "to": 178
+    },
+    {
+      "element": 198,
+      "from": 65,
+      "to": 178
+    },
+    {
+      "element": 1684,
+      "from": 24,
+      "to": 65
+    }
+  ],
+  "_call": {
+    "record": "experiments/results/large_wsc_panel_full_lp_v2/call_records/rail4872/r05.json",
+    "prompt_sha256": "cb5c2a87a11b33c2c4d8b0d7f3ce803147b7382e28ebe4a659d19201b0c87413",
+    "wall_seconds": 101.4232686245814,
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 34650,
+      "output_tokens": 12054,
+      "output_tokens_details": {
+        "thinking_tokens": 11471
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 12054,
+          "cache_read_input_tokens": 34650,
+          "cache_creation_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "model_usage": {
+      "claude-opus-5-5": {
+        "inputTokens": 2,
+        "outputTokens": 12054,
+        "cacheReadInputTokens": 34650,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.24801800000000002,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 11471,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-opus-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "reported_cost_usd": 0.24801800000000002
+  }
+}

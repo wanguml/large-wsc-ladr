@@ -1,0 +1,172 @@
+# AI-Augmented Computation for Large WSC Instances: rail2536
+
+- Universe elements: 2,536
+- Candidate sets: 1,081,841
+- Blocks: 149
+- LP guide: /Users/jie_wang/Documents/Codex/2026-07-10/i-m-working-on-paper-2/experiments/results/railway_full_lp_certified/rail2536_colgen_t180.json
+- LP guide certified: True
+- LP-weighted split penalty: 1387.54
+- Total deadline: 7200 seconds
+
+| Block | Elements | Raw candidates | Retained candidates | ILP budget | LLM budget | Local weight | Source |
+|---:|---:|---:|---:|---:|---:|---:|---|
+| 1 | 32 | 74,814 | 25,000 | 31.4s | 44.5s | 10.0 | weighted-greedy-rd |
+| 2 | 32 | 73,826 | 25,000 | 31.3s | 44.5s | 9.0 | weighted-greedy-rd |
+| 3 | 32 | 74,865 | 25,000 | 31.4s | 44.6s | 14.0 | weighted-greedy-rd |
+| 4 | 32 | 47,190 | 25,000 | 30.3s | 42.9s | 9.0 | weighted-greedy-rd |
+| 5 | 18 | 74,993 | 25,000 | 19.8s | 27.3s | 6.0 | weighted-greedy-rd |
+| 6 | 32 | 60,870 | 25,000 | 30.9s | 43.8s | 7.0 | highs-rd |
+| 7 | 32 | 66,957 | 25,000 | 31.1s | 44.2s | 9.0 | highs-rd |
+| 8 | 32 | 71,899 | 25,000 | 31.3s | 44.4s | 7.0 | weighted-greedy-rd |
+| 9 | 12 | 74,855 | 25,000 | 14.9s | 19.8s | 6.0 | weighted-greedy-rd |
+| 10 | 32 | 74,954 | 25,000 | 31.4s | 44.6s | 9.0 | highs-rd |
+| 11 | 32 | 68,865 | 25,000 | 31.2s | 44.3s | 8.0 | highs-rd |
+| 12 | 32 | 52,537 | 25,000 | 30.5s | 43.3s | 9.0 | highs-rd |
+| 13 | 16 | 74,992 | 25,000 | 18.2s | 24.8s | 10.0 | weighted-greedy-rd |
+| 14 | 32 | 72,211 | 25,000 | 31.3s | 44.4s | 10.0 | weighted-greedy-rd |
+| 15 | 32 | 74,888 | 25,000 | 31.4s | 44.6s | 11.0 | weighted-greedy-rd |
+| 16 | 24 | 74,937 | 25,000 | 24.8s | 34.7s | 9.0 | weighted-greedy-rd |
+| 17 | 23 | 74,802 | 25,000 | 24.0s | 33.4s | 9.0 | highs-rd |
+| 18 | 24 | 74,972 | 25,000 | 24.8s | 34.7s | 8.0 | weighted-greedy-rd |
+| 19 | 32 | 66,477 | 25,000 | 31.1s | 44.1s | 8.0 | highs-rd |
+| 20 | 32 | 72,306 | 25,000 | 31.3s | 44.4s | 11.0 | highs-rd |
+| 21 | 32 | 74,720 | 25,000 | 31.4s | 44.5s | 9.0 | weighted-greedy-rd |
+| 22 | 20 | 74,964 | 25,000 | 21.5s | 29.7s | 7.0 | weighted-greedy-rd |
+| 23 | 25 | 74,999 | 25,000 | 25.6s | 35.9s | 14.0 | weighted-greedy-rd |
+| 24 | 32 | 74,418 | 25,000 | 31.4s | 44.5s | 8.0 | highs-rd |
+| 25 | 6 | 18,593 | 18,593 | 9.3s | 11.5s | 1.0 | weighted-greedy-rd |
+| 26 | 31 | 71,730 | 25,000 | 30.4s | 43.2s | 16.0 | highs-rd |
+| 27 | 26 | 74,949 | 25,000 | 26.4s | 37.1s | 11.0 | highs-rd |
+| 28 | 32 | 53,993 | 25,000 | 30.6s | 43.4s | 10.0 | highs-rd |
+| 29 | 20 | 74,978 | 25,000 | 21.5s | 29.7s | 9.0 | highs-rd |
+| 30 | 32 | 39,499 | 25,000 | 29.9s | 42.3s | 8.0 | highs-rd |
+| 31 | 30 | 74,953 | 25,000 | 29.7s | 42.1s | 12.0 | highs-rd |
+| 32 | 32 | 74,271 | 25,000 | 31.3s | 44.5s | 9.0 | highs-rd |
+| 33 | 32 | 74,934 | 25,000 | 31.4s | 44.6s | 14.0 | highs-rd |
+| 34 | 29 | 74,960 | 25,000 | 28.9s | 40.8s | 11.0 | highs-rd |
+| 35 | 32 | 45,042 | 25,000 | 30.2s | 42.8s | 11.0 | highs-rd |
+| 36 | 32 | 74,887 | 25,000 | 31.4s | 44.6s | 10.0 | weighted-greedy-rd |
+| 37 | 21 | 74,866 | 25,000 | 22.3s | 31.0s | 11.0 | highs-rd |
+| 38 | 32 | 62,955 | 25,000 | 31.0s | 43.9s | 11.0 | highs-rd |
+| 39 | 30 | 74,912 | 25,000 | 29.7s | 42.1s | 11.0 | weighted-greedy-rd |
+| 40 | 27 | 74,942 | 25,000 | 27.2s | 38.4s | 7.0 | highs-rd |
+| 41 | 26 | 74,997 | 25,000 | 26.4s | 37.1s | 9.0 | highs-rd |
+| 42 | 32 | 35,064 | 25,000 | 29.6s | 41.9s | 10.0 | highs-rd |
+| 43 | 32 | 74,731 | 25,000 | 31.4s | 44.5s | 11.0 | highs-rd |
+| 44 | 27 | 74,995 | 25,000 | 27.3s | 38.4s | 13.0 | weighted-greedy-rd |
+| 45 | 25 | 74,980 | 25,000 | 25.6s | 35.9s | 12.0 | highs-rd |
+| 46 | 18 | 74,909 | 25,000 | 19.8s | 27.2s | 7.0 | highs-rd |
+| 47 | 26 | 74,745 | 25,000 | 26.4s | 37.1s | 9.0 | weighted-greedy-rd |
+| 48 | 14 | 74,961 | 25,000 | 16.5s | 22.3s | 6.0 | highs-rd |
+| 49 | 30 | 74,998 | 25,000 | 29.7s | 42.1s | 13.0 | highs-rd |
+| 50 | 32 | 53,585 | 25,000 | 30.6s | 43.4s | 9.0 | weighted-greedy-rd |
+| 51 | 31 | 73,382 | 25,000 | 30.5s | 43.2s | 9.0 | weighted-greedy-rd |
+| 52 | 25 | 74,998 | 25,000 | 25.6s | 35.9s | 10.0 | highs-rd |
+| 53 | 21 | 74,923 | 25,000 | 22.3s | 31.0s | 9.0 | weighted-greedy-rd |
+| 54 | 32 | 74,752 | 25,000 | 31.4s | 44.5s | 14.0 | highs-rd |
+| 55 | 21 | 74,824 | 25,000 | 22.3s | 31.0s | 8.0 | weighted-greedy-rd |
+| 56 | 32 | 72,249 | 25,000 | 31.3s | 44.4s | 9.0 | highs-rd |
+| 57 | 32 | 52,442 | 25,000 | 30.5s | 43.3s | 9.0 | highs-rd |
+| 58 | 19 | 74,993 | 25,000 | 20.7s | 28.5s | 9.0 | highs-rd |
+| 59 | 32 | 74,950 | 25,000 | 31.4s | 44.6s | 16.0 | highs-rd |
+| 60 | 32 | 68,509 | 25,000 | 31.2s | 44.2s | 11.0 | highs-rd |
+| 61 | 24 | 74,941 | 25,000 | 24.8s | 34.7s | 11.0 | highs-rd |
+| 62 | 32 | 58,325 | 25,000 | 30.8s | 43.7s | 13.0 | highs-rd |
+| 63 | 4 | 6,380 | 6,380 | 7.6s | 8.9s | 1.0 | weighted-greedy-rd |
+| 64 | 32 | 74,630 | 25,000 | 31.4s | 44.5s | 13.0 | highs-rd |
+| 65 | 4 | 21,993 | 21,993 | 7.9s | 9.4s | 1.0 | weighted-greedy-rd |
+| 66 | 31 | 74,885 | 25,000 | 30.5s | 43.3s | 11.0 | highs-rd |
+| 67 | 16 | 74,940 | 25,000 | 18.2s | 24.8s | 7.0 | highs-rd |
+| 68 | 32 | 73,224 | 25,000 | 31.3s | 44.5s | 8.0 | highs-rd |
+| 69 | 16 | 74,995 | 25,000 | 18.2s | 24.8s | 9.0 | weighted-greedy-rd |
+| 70 | 32 | 50,562 | 25,000 | 30.4s | 43.2s | 11.0 | weighted-greedy-rd |
+| 71 | 4 | 3,267 | 3,267 | 7.4s | 8.6s | 1.0 | weighted-greedy-rd |
+| 72 | 26 | 74,969 | 25,000 | 26.4s | 37.1s | 11.0 | highs-rd |
+| 73 | 23 | 74,847 | 25,000 | 24.0s | 33.4s | 9.0 | weighted-greedy-rd |
+| 74 | 17 | 74,885 | 25,000 | 19.0s | 26.0s | 9.0 | weighted-greedy-rd |
+| 75 | 14 | 57,922 | 25,000 | 16.3s | 21.9s | 5.0 | highs-rd |
+| 76 | 28 | 74,623 | 25,000 | 28.1s | 39.6s | 14.0 | highs-rd |
+| 77 | 7 | 17,121 | 17,121 | 10.0s | 12.5s | 2.0 | weighted-greedy-rd |
+| 78 | 32 | 49,128 | 25,000 | 30.4s | 43.1s | 11.0 | highs-rd |
+| 79 | 24 | 74,883 | 25,000 | 24.8s | 34.7s | 8.0 | highs-rd |
+| 80 | 27 | 74,977 | 25,000 | 27.3s | 38.4s | 8.0 | highs-rd |
+| 81 | 32 | 66,851 | 25,000 | 31.1s | 44.2s | 10.0 | highs-rd |
+| 82 | 12 | 74,830 | 25,000 | 14.9s | 19.8s | 5.0 | weighted-greedy-rd |
+| 83 | 8 | 11,132 | 11,132 | 10.5s | 13.2s | 4.0 | highs-rd |
+| 84 | 6 | 1,856 | 1,856 | 8.3s | 10.0s | 2.0 | weighted-greedy-rd |
+| 85 | 4 | 4,606 | 4,606 | 7.5s | 8.7s | 1.0 | weighted-greedy-rd |
+| 86 | 15 | 74,950 | 25,000 | 17.4s | 23.5s | 7.0 | weighted-greedy-rd |
+| 87 | 17 | 74,684 | 25,000 | 19.0s | 26.0s | 7.0 | highs-rd |
+| 88 | 14 | 73,931 | 25,000 | 16.5s | 22.3s | 6.0 | highs-rd |
+| 89 | 20 | 74,962 | 25,000 | 21.5s | 29.7s | 10.0 | highs-rd |
+| 90 | 18 | 73,295 | 25,000 | 19.8s | 27.2s | 7.0 | weighted-greedy-rd |
+| 91 | 26 | 74,816 | 25,000 | 26.4s | 37.1s | 11.0 | weighted-greedy-rd |
+| 92 | 24 | 73,146 | 25,000 | 24.7s | 34.6s | 12.0 | highs-rd |
+| 93 | 5 | 9,358 | 9,358 | 8.4s | 10.0s | 2.0 | highs-rd |
+| 94 | 16 | 74,434 | 25,000 | 18.2s | 24.8s | 7.0 | highs-rd |
+| 95 | 19 | 74,985 | 25,000 | 20.7s | 28.5s | 8.0 | weighted-greedy-rd |
+| 96 | 2 | 123 | 123 | 5.7s | 6.1s | 1.0 | weighted-greedy-rd |
+| 97 | 4 | 96 | 96 | 6.3s | 7.0s | 2.0 | weighted-greedy-rd |
+| 98 | 16 | 74,854 | 25,000 | 18.2s | 24.8s | 8.0 | highs-rd |
+| 99 | 16 | 74,520 | 25,000 | 18.2s | 24.8s | 7.0 | highs-rd |
+| 100 | 4 | 7,597 | 7,597 | 7.6s | 8.9s | 2.0 | highs-rd |
+| 101 | 15 | 63,334 | 25,000 | 17.2s | 23.3s | 8.0 | highs-rd |
+| 102 | 7 | 13,761 | 13,761 | 9.9s | 12.3s | 2.0 | weighted-greedy-rd |
+| 103 | 17 | 68,834 | 25,000 | 18.9s | 25.9s | 8.0 | highs-rd |
+| 104 | 8 | 35,994 | 25,000 | 11.2s | 14.2s | 3.0 | weighted-greedy-rd |
+| 105 | 3 | 8,156 | 8,156 | 7.0s | 8.0s | 1.0 | weighted-greedy-rd |
+| 106 | 3 | 31,683 | 25,000 | 7.3s | 8.4s | 1.0 | weighted-greedy-rd |
+| 107 | 5 | 39,642 | 25,000 | 8.9s | 10.8s | 2.0 | highs-rd |
+| 108 | 11 | 74,531 | 25,000 | 14.1s | 18.6s | 8.0 | highs-rd |
+| 109 | 6 | 18,078 | 18,078 | 9.3s | 11.5s | 3.0 | weighted-greedy-rd |
+| 110 | 7 | 32,464 | 25,000 | 10.3s | 13.0s | 4.0 | highs-rd |
+| 111 | 5 | 64,245 | 25,000 | 9.1s | 11.1s | 1.0 | weighted-greedy-rd |
+| 112 | 3 | 4,960 | 4,960 | 6.9s | 7.8s | 2.0 | weighted-greedy-rd |
+| 113 | 3 | 4,599 | 4,599 | 6.9s | 7.8s | 2.0 | weighted-greedy-rd |
+| 114 | 3 | 35,718 | 25,000 | 7.3s | 8.5s | 2.0 | weighted-greedy-rd |
+| 115 | 1 | 89 | 89 | 5.3s | 5.5s | 1.0 | weighted-greedy-rd |
+| 116 | 1 | 302 | 302 | 5.4s | 5.6s | 1.0 | weighted-greedy-rd |
+| 117 | 6 | 42,647 | 25,000 | 9.7s | 12.0s | 3.0 | weighted-greedy-rd |
+| 118 | 1 | 213 | 213 | 5.4s | 5.6s | 2.0 | weighted-greedy-rd |
+| 119 | 3 | 28,817 | 25,000 | 7.3s | 8.4s | 2.0 | highs-rd |
+| 120 | 3 | 18,013 | 18,013 | 7.2s | 8.2s | 2.0 | weighted-greedy-rd |
+| 121 | 2 | 944 | 944 | 6.0s | 6.5s | 1.0 | weighted-greedy-rd |
+| 122 | 3 | 46,568 | 25,000 | 7.4s | 8.6s | 2.0 | weighted-greedy-rd |
+| 123 | 3 | 9,765 | 9,765 | 7.0s | 8.0s | 2.0 | weighted-greedy-rd |
+| 124 | 18 | 50,249 | 25,000 | 19.3s | 26.5s | 11.0 | highs-rd |
+| 125 | 2 | 32,119 | 25,000 | 6.5s | 7.3s | 2.0 | weighted-greedy-rd |
+| 126 | 2 | 2,463 | 2,463 | 6.1s | 6.7s | 2.0 | highs-rd |
+| 127 | 1 | 1,102 | 1,102 | 5.5s | 5.8s | 1.0 | weighted-greedy-rd |
+| 128 | 3 | 68,731 | 25,000 | 7.5s | 8.7s | 2.0 | weighted-greedy-rd |
+| 129 | 3 | 16,540 | 16,540 | 7.1s | 8.2s | 2.0 | weighted-greedy-rd |
+| 130 | 6 | 41,177 | 25,000 | 9.7s | 12.0s | 3.0 | weighted-greedy-rd |
+| 131 | 2 | 28,216 | 25,000 | 6.5s | 7.3s | 1.0 | weighted-greedy-rd |
+| 132 | 1 | 5,065 | 5,065 | 5.6s | 5.9s | 2.0 | weighted-greedy-rd |
+| 133 | 1 | 3,864 | 3,864 | 5.6s | 5.9s | 1.0 | weighted-greedy-rd |
+| 134 | 1 | 86,666 | 25,000 | 5.8s | 6.3s | 1.0 | weighted-greedy-rd |
+| 135 | 1 | 12,385 | 12,385 | 5.7s | 6.0s | 1.0 | weighted-greedy-rd |
+| 136 | 1 | 12,401 | 12,401 | 5.7s | 6.0s | 1.0 | weighted-greedy-rd |
+| 137 | 1 | 18,155 | 18,155 | 5.7s | 6.1s | 1.0 | weighted-greedy-rd |
+| 138 | 1 | 5,682 | 5,682 | 5.6s | 6.0s | 1.0 | weighted-greedy-rd |
+| 139 | 1 | 53,742 | 25,000 | 5.8s | 6.2s | 1.0 | weighted-greedy-rd |
+| 140 | 2 | 2,354 | 2,354 | 6.1s | 6.7s | 2.0 | weighted-greedy-rd |
+| 141 | 2 | 27,821 | 25,000 | 6.5s | 7.3s | 2.0 | weighted-greedy-rd |
+| 142 | 1 | 71,667 | 25,000 | 5.8s | 6.2s | 1.0 | weighted-greedy-rd |
+| 143 | 1 | 6,465 | 6,465 | 5.6s | 6.0s | 1.0 | weighted-greedy-rd |
+| 144 | 1 | 2,628 | 2,628 | 5.6s | 5.9s | 1.0 | weighted-greedy-rd |
+| 145 | 1 | 45,043 | 25,000 | 5.8s | 6.2s | 1.0 | weighted-greedy-rd |
+| 146 | 1 | 27,711 | 25,000 | 5.8s | 6.1s | 1.0 | weighted-greedy-rd |
+| 147 | 1 | 3,112 | 3,112 | 5.6s | 5.9s | 1.0 | weighted-greedy-rd |
+| 148 | 1 | 3,064 | 3,064 | 5.6s | 5.9s | 1.0 | weighted-greedy-rd |
+| 149 | 1 | 2,977 | 2,977 | 5.6s | 5.9s | 1.0 | weighted-greedy-rd |
+
+## Combined verified cover
+
+- Weight before global reverse deletion: 959
+- Weight after global reverse deletion: 817
+- Selected sets after reverse deletion: 530
+- Covers the full universe: True
+- Accepted LLM refinements: 0
+- Global WG-RD baseline weight: 882
+- Returned weight: 697
+- Returned source: supplied-global-incumbent-rd

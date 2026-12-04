@@ -1,0 +1,26 @@
+[
+  {
+    "instance": "rail2586",
+    "method": "reverse-hybrid",
+    "original_start": 1108.0,
+    "refined_start": 1103.0,
+    "original_final": 996.0,
+    "refined_final": 978.0,
+    "comparison_cutoff_seconds": 600.0,
+    "original_terminal": 996.0,
+    "refined_terminal": 978.0,
+    "original_terminal_discovery_seconds": 305.0123315844685,
+    "refined_terminal_discovery_seconds": 104.96997558418661,
+    "refined_advantage": 18.0,
+    "winner": "refined",
+    "terminal_refined_advantage": 18.0,
+    "terminal_winner": "refined",
+    "llm_latency_seconds": 133.2464279597625,
+    "llm_cost_usd": 0.47383580000000003,
+    "original_local_budget_seconds": 600.0,
+    "refined_local_budget_seconds": 600.0,
+    "original_elapsed_seconds": 606.7200055001304,
+    "refined_elapsed_seconds_including_llm": 735.616438918747,
+    "safeguarded_final": 978.0
+  }
+]

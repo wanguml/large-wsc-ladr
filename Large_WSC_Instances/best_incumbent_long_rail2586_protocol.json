@@ -1,0 +1,22 @@
+{
+  "protocol_id": "large-wsc-best-incumbent-long-rail2586-v1",
+  "created_date": "2026-12-01",
+  "purpose": "seek a verified rail2586 cover lighter than the published 2019 reference value 944, starting from the strongest previously verified incumbent rather than measuring the causal effect of decomposition refinement",
+  "instance": "rail2586",
+  "incumbent": "experiments/results/large_wsc_final_cover_llm_v1/classical/lns/seed1/rail2586.json",
+  "incumbent_weight": 959,
+  "lp_result": "experiments/results/railway_full_lp/rail2586_colgen_t180.json",
+  "mode": "lns-then-master",
+  "deadline_seconds": 3600,
+  "lns_seconds": 600,
+  "rilp_seconds": 3000,
+  "master_pool_size": 250000,
+  "repair_pool_size": 250000,
+  "lns_neighborhood_count": 3,
+  "lns_neighborhood_seconds": 200,
+  "lns_destroy_size": 427,
+  "lns_seed": 1,
+  "threads": 4,
+  "output": "experiments/results/large_wsc_best_incumbent_long_v1/rail2586_lns600_rilp3000_pool250k.json",
+  "llm_calls": 0
+}

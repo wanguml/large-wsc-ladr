@@ -1,0 +1,157 @@
+{
+  "moves": [
+    {
+      "element": 509,
+      "from": 15,
+      "to": 18
+    },
+    {
+      "element": 510,
+      "from": 15,
+      "to": 18
+    },
+    {
+      "element": 466,
+      "from": 15,
+      "to": 18
+    },
+    {
+      "element": 467,
+      "from": 15,
+      "to": 18
+    },
+    {
+      "element": 41,
+      "from": 9,
+      "to": 52
+    },
+    {
+      "element": 166,
+      "from": 9,
+      "to": 52
+    },
+    {
+      "element": 167,
+      "from": 9,
+      "to": 52
+    },
+    {
+      "element": 168,
+      "from": 9,
+      "to": 52
+    },
+    {
+      "element": 123,
+      "from": 3,
+      "to": 53
+    },
+    {
+      "element": 12,
+      "from": 1,
+      "to": 3
+    },
+    {
+      "element": 97,
+      "from": 7,
+      "to": 53
+    },
+    {
+      "element": 474,
+      "from": 7,
+      "to": 28
+    },
+    {
+      "element": 303,
+      "from": 7,
+      "to": 9
+    },
+    {
+      "element": 407,
+      "from": 17,
+      "to": 7
+    },
+    {
+      "element": 532,
+      "from": 17,
+      "to": 7
+    },
+    {
+      "element": 27,
+      "from": 17,
+      "to": 18
+    },
+    {
+      "element": 101,
+      "from": 17,
+      "to": 18
+    },
+    {
+      "element": 268,
+      "from": 17,
+      "to": 18
+    },
+    {
+      "element": 473,
+      "from": 10,
+      "to": 15
+    }
+  ],
+  "_call": {
+    "record": "experiments/results/large_wsc_panel_full_lp_v2/call_records/rail582/r05.json",
+    "prompt_sha256": "36edb9a199bdaa503ed9e14a2696204a82d89fefbd63c91167451d9b1673b204",
+    "wall_seconds": 50.90870437491685,
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 10394,
+      "output_tokens": 5578,
+      "output_tokens_details": {
+        "thinking_tokens": 5259
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5578,
+          "cache_read_input_tokens": 10394,
+          "cache_creation_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "model_usage": {
+      "claude-opus-5-5": {
+        "inputTokens": 2,
+        "outputTokens": 5578,
+        "cacheReadInputTokens": 10394,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.11364679999999999,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 5259,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-opus-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "reported_cost_usd": 0.11364679999999999
+  }
+}

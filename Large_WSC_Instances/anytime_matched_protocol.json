@@ -1,0 +1,39 @@
+{
+  "protocol_id": "large-wsc-retrospective-matched-time-v1",
+  "created_date": "2026-11-20",
+  "comparison_scope": "refinement from the same verified incumbent",
+  "status": "exploratory-retrospective",
+  "warning": "Each matched deadline is the ceiling of the time at which the development run first found its final best cover. These deadlines were selected after observing the development runs and therefore do not constitute a confirmatory comparison.",
+  "threads": 4,
+  "confirmatory_checkpoints_seconds": [60, 300, 900, 1800, 3600, 7200],
+  "instances": [
+    {
+      "name": "rail2536",
+      "incumbent": "experiments/results/railway_full_lp/rail2536_model_case.json",
+      "lp_result": "experiments/results/railway_full_lp/rail2536_colgen_t180.json",
+      "development_result": "experiments/results/large_wsc_deadline_v1/rail2536_master_t300.json",
+      "matched_deadline_seconds": 239
+    },
+    {
+      "name": "rail2586",
+      "incumbent": "experiments/results/large_wsc_panel_v1/refined/r04/rail2586/result.json",
+      "lp_result": "experiments/results/railway_full_lp/rail2586_colgen_t180.json",
+      "development_result": "experiments/results/large_wsc_deadline_v1/rail2586_classical_large_lns_seed1_t300.json",
+      "matched_deadline_seconds": 125
+    },
+    {
+      "name": "rail4284",
+      "incumbent": "experiments/results/large_wsc_panel_v1/refined/r04/rail4284/result.json",
+      "lp_result": "experiments/results/railway_full_lp/rail4284_colgen_t180.json",
+      "development_result": "experiments/results/large_wsc_deadline_v1/rail4284_classical_large_lns_seed2_t300.json",
+      "matched_deadline_seconds": 127
+    },
+    {
+      "name": "rail4872",
+      "incumbent": "experiments/results/large_wsc_panel_v1/refined/r02/rail4872/result.json",
+      "lp_result": "experiments/results/railway_full_lp/rail4872_colgen_t180.json",
+      "development_result": "experiments/results/large_wsc_deadline_v1/rail4872_master_t300.json",
+      "matched_deadline_seconds": 273
+    }
+  ]
+}

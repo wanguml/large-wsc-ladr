@@ -1,0 +1,82 @@
+{
+  "moves": [
+    {
+      "element": 1370,
+      "from": 56,
+      "to": 84
+    },
+    {
+      "element": 313,
+      "from": 30,
+      "to": 102
+    },
+    {
+      "element": 2481,
+      "from": 47,
+      "to": 109
+    },
+    {
+      "element": 726,
+      "from": 79,
+      "to": 110
+    }
+  ],
+  "_call": {
+    "record": "experiments/results/large_wsc_k_sensitivity_v1/call_records/k500/rail2536/r01.json",
+    "prompt_sha256": "aab77ab695737f326766a83aea26f2ef180e81d694321edc1cbf22c0e097a554",
+    "wall_seconds": 86.30640483275056,
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 35203,
+      "cache_read_input_tokens": 649,
+      "output_tokens": 10107,
+      "output_tokens_details": {
+        "thinking_tokens": 10026
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 35203,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 10107,
+          "cache_read_input_tokens": 649,
+          "cache_creation_input_tokens": 35203,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 35203
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "model_usage": {
+      "claude-opus-5-5": {
+        "inputTokens": 2,
+        "outputTokens": 10107,
+        "cacheReadInputTokens": 649,
+        "cacheCreationInputTokens": 35203,
+        "webSearchRequests": 0,
+        "costUSD": 0.4839018,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 10026,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 35203,
+        "canonicalModel": "claude-opus-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "reported_cost_usd": 0.4839018
+  }
+}

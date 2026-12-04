@@ -1,0 +1,82 @@
+{
+  "protocol_id": "large-wsc-seven-railway-v1",
+  "frozen_date": "2026-11-19",
+  "status": "frozen-before-six-new-instance-runs",
+  "development_instance": "rail2536",
+  "instances": [
+    {
+      "name": "rail507",
+      "lp_result": "experiments/results/railway_full_lp/rail507_full_lp_t120.json",
+      "global_incumbent": "experiments/results/railway_milp/rail507_highs_warm_t300.json"
+    },
+    {
+      "name": "rail516",
+      "lp_result": "experiments/results/railway_full_lp/rail516_full_lp_t120.json",
+      "global_incumbent": "experiments/results/railway_milp/rail516_highs_t10.json"
+    },
+    {
+      "name": "rail582",
+      "lp_result": "experiments/results/railway_full_lp/rail582_full_lp_t120.json",
+      "global_incumbent": "experiments/results/railway_milp/rail582_highs_t60.json"
+    },
+    {
+      "name": "rail2536",
+      "lp_result": "experiments/results/railway_full_lp/rail2536_colgen_t180.json",
+      "global_incumbent": "experiments/results/railway_full_lp/rail2536_model_case.json"
+    },
+    {
+      "name": "rail2586",
+      "lp_result": "experiments/results/railway_full_lp/rail2586_colgen_t180.json",
+      "global_incumbent": "experiments/results/railway_milp/rail2586_highs_warm_t60.json"
+    },
+    {
+      "name": "rail4284",
+      "lp_result": "experiments/results/railway_full_lp/rail4284_colgen_t180.json",
+      "global_incumbent": "experiments/results/railway_milp/rail4284_highs_warm_t60.json"
+    },
+    {
+      "name": "rail4872",
+      "lp_result": "experiments/results/railway_full_lp/rail4872_colgen_t180.json",
+      "global_incumbent": "experiments/results/railway_milp/rail4872_highs_warm_t60.json"
+    }
+  ],
+  "partition_repetitions": 5,
+  "oracle": {
+    "provider": "claude-code",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "calls_are_independent": true,
+    "same_initial_prompt_for_every_repetition": true
+  },
+  "parameters": {
+    "max_block_elements": 32,
+    "max_raw_candidates": 75000,
+    "max_local_candidates": 25000,
+    "max_prompt_candidates": 3000,
+    "prompt_token_budget": 100000,
+    "characters_per_token": 1.7,
+    "total_deadline_seconds": 7200,
+    "partition_reserve_seconds": 120,
+    "global_reserve_seconds": 300,
+    "llm_fraction": 0.6,
+    "minimum_stage_seconds": 5,
+    "threads": 2
+  },
+  "reporting": {
+    "primary_comparison": "verified refined decomposition versus unrefined decomposition",
+    "secondary_comparisons": [
+      "full-instance weighted-greedy followed by reverse deletion",
+      "time-limited HiGHS incumbent",
+      "best supplied verified incumbent"
+    ],
+    "metrics": [
+      "accepted move count",
+      "split score before and after",
+      "cover weight before and after global reverse deletion",
+      "improvement frequency",
+      "best and mean verified improvement",
+      "call latency and token cost when available",
+      "move rejection counts and reasons"
+    ]
+  }
+}

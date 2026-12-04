@@ -1,0 +1,27 @@
+Supplied global baselines for the main large-WSC panel
+
+These full-universe covers were generated independently of the partition-
+refinement panel. They are additional final-selection safeguards, not local
+block covers and not the starting covers for the matched decomposition-based
+LNS-RILP comparisons. Those comparisons use assembled decomposition covers.
+
+For rail2536, a 30-second HiGHS run over an LP-guided candidate pool supplied
+a cover of weight 697. For rail2586, rail4284, and rail4872, one-minute
+warm-started full-instance HiGHS runs supplied feasible incumbents. Coverage
+and total weight are checked locally before admission; global RD may further
+reduce a supplied cover. The source pool and run settings are retained in
+the referenced JSON records rather than reconstructed from rounded timings.
+
+The main panel's supplied-baseline paths are in:
+Large_WSC_Instances/panel_protocol_full_lp.json
+
+rail2536: experiments/results/railway_full_lp/rail2536_model_case.json
+rail2586: experiments/results/railway_milp/rail2586_highs_warm_t60.json
+rail4284: experiments/results/railway_milp/rail4284_highs_warm_t60.json
+rail4872: experiments/results/railway_milp/rail4872_highs_warm_t60.json
+
+Charge construction and verification when reporting an end-to-end algorithm
+output that uses a supplied baseline. The decomposition-only table reports
+the assembled cover before the safeguard; its caption explicitly excludes
+external-incumbent construction. Do not confuse that timing with a complete
+baseline-safeguarded execution time.

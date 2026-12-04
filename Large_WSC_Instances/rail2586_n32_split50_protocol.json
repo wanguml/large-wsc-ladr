@@ -1,0 +1,29 @@
+{
+  "protocol_id": "rail2586-n32-lns-rilp-50-50-v1",
+  "specified_date": "2026-12-03",
+  "objective": "Change only the local LNS/RILP time allocation to 300/300 seconds for the saved cap-32 original and LLM-refined covers; no new LLM calls.",
+  "continuation_seconds": 600,
+  "hybrid_rilp_seconds": 300,
+  "llm_latency_counts_against_continuation_seconds": false,
+  "threads": 4,
+  "master_pool_size": 100000,
+  "repair_pool_size": 100000,
+  "lns_neighborhood_count": 3,
+  "lns_neighborhood_seconds": 100,
+  "lns_destroy_fraction": 0.7,
+  "lns_seed": 1,
+  "instances": [
+    {
+      "name": "rail2586",
+      "lp_result": "experiments/results/railway_full_lp/rail2586_colgen_t180.json",
+      "original_decomposition": "experiments/results/large_wsc_panel_full_lp_v2/baseline/rail2586/result.json",
+      "refined_decomposition": "experiments/results/large_wsc_panel_full_lp_v2/refined/r02/rail2586/result.json",
+      "llm_response": "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2586/r02.json",
+      "llm_responses": [
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2586/r01.json",
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2586/r02.json",
+        "experiments/results/large_wsc_panel_full_lp_v2/responses/rail2586/r03.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "protocol_id": "large-wsc-seven-railway-full-lp-v2",
+  "instance": "rail4284",
+  "repetition": 1,
+  "provider": "claude-code",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "prompt_path": "experiments/results/large_wsc_panel_full_lp_v2/baseline/rail4284/partition_refinement_prompt.txt",
+  "prompt_sha256": "b5a85ac97b8cc638ac2545f20a96b69e30ad5d1b5a16976cb550123782f1e611",
+  "ok": true,
+  "timed_out": false,
+  "wall_seconds": 228.80065129231662,
+  "return_code": 0,
+  "error": null,
+  "response": "```json\n{\"moves\":[{\"element\":485,\"from\":88,\"to\":147},{\"element\":1996,\"from\":73,\"to\":147},{\"element\":4122,\"from\":40,\"to\":121},{\"element\":3302,\"from\":40,\"to\":121},{\"element\":4266,\"from\":40,\"to\":121},{\"element\":4267,\"from\":40,\"to\":121},{\"element\":335,\"from\":40,\"to\":121},{\"element\":4138,\"from\":83,\"to\":121},{\"element\":573,\"from\":35,\"to\":169},{\"element\":3714,\"from\":123,\"to\":169},{\"element\":3715,\"from\":89,\"to\":169},{\"element\":979,\"from\":86,\"to\":165},{\"element\":4006,\"from\":44,\"to\":162},{\"element\":4007,\"from\":44,\"to\":162},{\"element\":4049,\"from\":44,\"to\":162},{\"element\":3956,\"from\":44,\"to\":162},{\"element\":114,\"from\":37,\"to\":161},{\"element\":653,\"from\":66,\"to\":161},{\"element\":654,\"from\":66,\"to\":161},{\"element\":4066,\"from\":71,\"to\":159},{\"element\":2124,\"from\":19,\"to\":159},{\"element\":2125,\"from\":19,\"to\":159},{\"element\":1060,\"from\":17,\"to\":154},{\"element\":1098,\"from\":22,\"to\":154},{\"element\":4244,\"from\":34,\"to\":154},{\"element\":1051,\"from\":66,\"to\":154},{\"element\":1052,\"from\":24,\"to\":154},{\"element\":4199,\"from\":42,\"to\":150},{\"element\":3635,\"from\":65,\"to\":150},{\"element\":3665,\"from\":80,\"to\":150},{\"element\":4179,\"from\":17,\"to\":119},{\"element\":2524,\"from\":14,\"to\":142},{\"element\":4009,\"from\":11,\"to\":120},{\"element\":2474,\"from\":190,\"to\":20},{\"element\":3119,\"from\":20,\"to\":32},{\"element\":1177,\"from\":32,\"to\":137},{\"element\":1786,\"from\":137,\"to\":190},{\"element\":3687,\"from\":191,\"to\":139},{\"element\":3621,\"from\":139,\"to\":191},{\"element\":4194,\"from\":186,\"to\":85},{\"element\":2986,\"from\":85,\"to\":186},{\"element\":4084,\"from\":187,\"to\":72},{\"element\":3725,\"from\":72,\"to\":187},{\"element\":4125,\"from\":197,\"to\":108},{\"element\":1999,\"from\":108,\"to\":197}]}\n```",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 30559,
+    "cache_read_input_tokens": 2303,
+    "output_tokens": 26496,
+    "output_tokens_details": {
+      "thinking_tokens": 25723
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 30559,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 26496,
+        "cache_read_input_tokens": 2303,
+        "cache_creation_input_tokens": 30559,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 30559
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 26496,
+      "cacheReadInputTokens": 2303,
+      "cacheCreationInputTokens": 30559,
+      "webSearchRequests": 0,
+      "costUSD": 0.7748606,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 25723,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 30559,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "reported_cost_usd": 0.7748606
+}

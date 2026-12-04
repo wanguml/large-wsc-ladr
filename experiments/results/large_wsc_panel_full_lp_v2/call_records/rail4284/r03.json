@@ -1,0 +1,69 @@
+{
+  "protocol_id": "large-wsc-seven-railway-full-lp-v2",
+  "instance": "rail4284",
+  "repetition": 3,
+  "provider": "claude-code",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "prompt_path": "experiments/results/large_wsc_panel_full_lp_v2/baseline/rail4284/partition_refinement_prompt.txt",
+  "prompt_sha256": "b5a85ac97b8cc638ac2545f20a96b69e30ad5d1b5a16976cb550123782f1e611",
+  "ok": true,
+  "timed_out": false,
+  "wall_seconds": 108.01178737543523,
+  "return_code": 0,
+  "error": null,
+  "response": "```json\n{\"moves\":[\n{\"element\":485,\"from\":88,\"to\":147},\n{\"element\":1996,\"from\":73,\"to\":147},\n{\"element\":4009,\"from\":11,\"to\":120},\n{\"element\":4179,\"from\":17,\"to\":119},\n{\"element\":2524,\"from\":14,\"to\":142},\n{\"element\":3531,\"from\":117,\"to\":149},\n{\"element\":979,\"from\":86,\"to\":165},\n{\"element\":4006,\"from\":44,\"to\":162},\n{\"element\":4007,\"from\":44,\"to\":162},\n{\"element\":4049,\"from\":44,\"to\":162},\n{\"element\":3956,\"from\":44,\"to\":162},\n{\"element\":3893,\"from\":57,\"to\":158},\n{\"element\":3894,\"from\":57,\"to\":158},\n{\"element\":4073,\"from\":57,\"to\":158},\n{\"element\":4138,\"from\":83,\"to\":121},\n{\"element\":4122,\"from\":40,\"to\":121},\n{\"element\":3302,\"from\":40,\"to\":121},\n{\"element\":4266,\"from\":40,\"to\":121},\n{\"element\":4267,\"from\":40,\"to\":121},\n{\"element\":335,\"from\":40,\"to\":121},\n{\"element\":2124,\"from\":19,\"to\":159},\n{\"element\":2125,\"from\":19,\"to\":159},\n{\"element\":4066,\"from\":71,\"to\":159},\n{\"element\":2474,\"from\":190,\"to\":20},\n{\"element\":1094,\"from\":20,\"to\":190},\n{\"element\":849,\"from\":48,\"to\":52},\n{\"element\":1300,\"from\":52,\"to\":48},\n{\"element\":3591,\"from\":156,\"to\":15},\n{\"element\":3592,\"from\":156,\"to\":15},\n{\"element\":3818,\"from\":156,\"to\":15},\n{\"element\":1472,\"from\":15,\"to\":156},\n{\"element\":1473,\"from\":15,\"to\":156},\n{\"element\":1474,\"from\":15,\"to\":156},\n{\"element\":1415,\"from\":30,\"to\":60},\n{\"element\":535,\"from\":60,\"to\":30},\n{\"element\":1824,\"from\":21,\"to\":50},\n{\"element\":1825,\"from\":21,\"to\":50},\n{\"element\":203,\"from\":50,\"to\":21},\n{\"element\":385,\"from\":50,\"to\":21},\n{\"element\":1418,\"from\":18,\"to\":28},\n{\"element\":1009,\"from\":28,\"to\":18},\n{\"element\":2781,\"from\":72,\"to\":30},\n{\"element\":418,\"from\":30,\"to\":72},\n{\"element\":2578,\"from\":20,\"to\":27},\n{\"element\":44,\"from\":27,\"to\":20},\n{\"element\":1061,\"from\":17,\"to\":25},\n{\"element\":595,\"from\":25,\"to\":17},\n{\"element\":974,\"from\":70,\"to\":85},\n{\"element\":975,\"from\":70,\"to\":85},\n{\"element\":1049,\"from\":85,\"to\":70},\n{\"element\":1390,\"from\":85,\"to\":70},\n{\"element\":585,\"from\":30,\"to\":34},\n{\"element\":93,\"from\":34,\"to\":30},\n{\"element\":972,\"from\":44,\"to\":52},\n{\"element\":550,\"from\":52,\"to\":44},\n{\"element\":1533,\"from\":86,\"to\":92},\n{\"element\":613,\"from\":92,\"to\":86},\n{\"element\":82,\"from\":48,\"to\":71},\n{\"element\":3257,\"from\":37,\"to\":61},\n{\"element\":433,\"from\":61,\"to\":37}\n]}\n```",
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 32862,
+    "output_tokens": 12766,
+    "output_tokens_details": {
+      "thinking_tokens": 11689
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 12766,
+        "cache_read_input_tokens": 32862,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "model_usage": {
+    "claude-opus-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 12766,
+      "cacheReadInputTokens": 32862,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 0,
+      "costUSD": 0.2619004,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 11689,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "reported_cost_usd": 0.2619004
+}

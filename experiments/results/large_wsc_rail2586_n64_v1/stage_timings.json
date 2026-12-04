@@ -1,0 +1,32 @@
+[
+  {
+    "stage": "baseline",
+    "wall_seconds": 31.12538941670209,
+    "return_code": 0
+  },
+  {
+    "stage": "evaluate-r01",
+    "wall_seconds": 21.24750474933535,
+    "return_code": 0
+  },
+  {
+    "stage": "evaluate-r02",
+    "wall_seconds": 17.660361458547413,
+    "return_code": 0
+  },
+  {
+    "stage": "evaluate-r03",
+    "wall_seconds": 17.690560915507376,
+    "return_code": 0
+  },
+  {
+    "stage": "continuation-original",
+    "wall_seconds": 602.3829658329487,
+    "return_code": 0
+  },
+  {
+    "stage": "continuation-refined",
+    "wall_seconds": 600.5735372491181,
+    "return_code": 0
+  }
+]

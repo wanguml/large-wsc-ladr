@@ -1,0 +1,28 @@
+Crossing-set summary-cap study: protocol history
+
+The primary manuscript comparison uses K=200,500,1000 and the first three
+calls for each distinct serialized query on each of the four larger railway
+instances (36 calls). Every query starts from its unrefined decomposition;
+there is no shared conversation history and refinements are not chained.
+
+The K=200 portion uses the first three calls of the earlier five-call panel.
+The other two calls remain archived but are excluded from the three-cap
+comparison. The original K=200 query, verifier, and numerical settings were
+fixed before the reported four-instance panel.
+
+The expanded summary-cap experiment was specified after exploratory K=500
+and K=1000 calls on rail2536 and rail4872, but before expansion to rail2586
+and rail4284. Other numerical settings remained unchanged. The larger-K
+study should not be described as specified before all exploratory calls.
+
+The outcome measured here is assembled decomposition-cover weight, not the
+result of a matched downstream LNS-RILP run for every K. The separately
+reported downstream comparison uses K=200. Subsequent rail2586 block-scale
+and time-allocation studies are distinct follow-up experiments and are not
+included in this 36-call total.
+
+Relevant protocols and results:
+Large_WSC_Instances/panel_protocol_full_lp.json
+Large_WSC_Instances/k_portfolio_protocol.json
+experiments/results/large_wsc_panel_full_lp_v2/
+experiments/results/large_wsc_k_sensitivity_v1/

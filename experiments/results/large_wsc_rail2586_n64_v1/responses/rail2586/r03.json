@@ -1,0 +1,247 @@
+{
+  "moves": [
+    {
+      "element": 1756,
+      "from": 2,
+      "to": 65
+    },
+    {
+      "element": 1068,
+      "from": 2,
+      "to": 23
+    },
+    {
+      "element": 815,
+      "from": 2,
+      "to": 101
+    },
+    {
+      "element": 1772,
+      "from": 2,
+      "to": 50
+    },
+    {
+      "element": 1354,
+      "from": 67,
+      "to": 128
+    },
+    {
+      "element": 244,
+      "from": 67,
+      "to": 128
+    },
+    {
+      "element": 1357,
+      "from": 67,
+      "to": 128
+    },
+    {
+      "element": 933,
+      "from": 12,
+      "to": 142
+    },
+    {
+      "element": 932,
+      "from": 28,
+      "to": 142
+    },
+    {
+      "element": 725,
+      "from": 2,
+      "to": 127
+    },
+    {
+      "element": 2446,
+      "from": 3,
+      "to": 64
+    },
+    {
+      "element": 826,
+      "from": 2,
+      "to": 28
+    },
+    {
+      "element": 1633,
+      "from": 7,
+      "to": 159
+    },
+    {
+      "element": 1634,
+      "from": 7,
+      "to": 159
+    },
+    {
+      "element": 170,
+      "from": 7,
+      "to": 159
+    },
+    {
+      "element": 1637,
+      "from": 7,
+      "to": 159
+    },
+    {
+      "element": 1638,
+      "from": 7,
+      "to": 159
+    },
+    {
+      "element": 1510,
+      "from": 97,
+      "to": 149
+    },
+    {
+      "element": 1698,
+      "from": 97,
+      "to": 149
+    },
+    {
+      "element": 1267,
+      "from": 62,
+      "to": 131
+    },
+    {
+      "element": 1522,
+      "from": 3,
+      "to": 153
+    },
+    {
+      "element": 283,
+      "from": 31,
+      "to": 124
+    },
+    {
+      "element": 1290,
+      "from": 12,
+      "to": 2
+    },
+    {
+      "element": 193,
+      "from": 12,
+      "to": 2
+    },
+    {
+      "element": 2505,
+      "from": 6,
+      "to": 12
+    },
+    {
+      "element": 2424,
+      "from": 62,
+      "to": 3
+    },
+    {
+      "element": 1237,
+      "from": 68,
+      "to": 138
+    },
+    {
+      "element": 1809,
+      "from": 68,
+      "to": 138
+    },
+    {
+      "element": 1810,
+      "from": 68,
+      "to": 138
+    },
+    {
+      "element": 1868,
+      "from": 18,
+      "to": 138
+    },
+    {
+      "element": 1820,
+      "from": 34,
+      "to": 150
+    },
+    {
+      "element": 909,
+      "from": 34,
+      "to": 150
+    },
+    {
+      "element": 892,
+      "from": 34,
+      "to": 150
+    },
+    {
+      "element": 198,
+      "from": 53,
+      "to": 151
+    },
+    {
+      "element": 1317,
+      "from": 55,
+      "to": 67
+    },
+    {
+      "element": 1318,
+      "from": 55,
+      "to": 67
+    },
+    {
+      "element": 1426,
+      "from": 56,
+      "to": 67
+    }
+  ],
+  "_call": {
+    "record": "experiments/results/large_wsc_rail2586_n64_v1/call_records/rail2586/r03.json",
+    "prompt_sha256": "f562d242bf53e1cfbfaca3daa131387fde2d88692e0781dd0c963b4447119700",
+    "wall_seconds": 47.741353292018175,
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 21949,
+      "output_tokens": 5375,
+      "output_tokens_details": {
+        "thinking_tokens": 4748
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5375,
+          "cache_read_input_tokens": 21949,
+          "cache_creation_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "model_usage": {
+      "claude-opus-5-5": {
+        "inputTokens": 2,
+        "outputTokens": 5375,
+        "cacheReadInputTokens": 21949,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.11189779999999998,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 4748,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-opus-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "reported_cost_usd": 0.11189779999999998
+  }
+}

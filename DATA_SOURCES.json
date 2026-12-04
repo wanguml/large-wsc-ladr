@@ -1,0 +1,42 @@
+{
+  "download_page": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/scpinfo.html",
+  "data_directory": "experiments/data_sources/orlib",
+  "redistribution": "Original benchmark files not included; obtain from OR-Library.",
+  "instances": [
+    {
+      "name": "rail2536.txt",
+      "bytes": 57861979,
+      "sha256": "9740a7b8b18a76f1b603431e5f4c67cf3e32c9c477c896404119947b249d5a05"
+    },
+    {
+      "name": "rail2586.txt",
+      "bytes": 42703562,
+      "sha256": "e40afc2e11ad8ab8cb7308b242ef23fe750a42a60920fab4cdf9a7a8db32b3a5"
+    },
+    {
+      "name": "rail4284.txt",
+      "bytes": 61348124,
+      "sha256": "1ac5d1aeb42dd256cb975d82080376660c3d0a9d85bac84c32e8746a0e836356"
+    },
+    {
+      "name": "rail4872.txt",
+      "bytes": 49613521,
+      "sha256": "4bad1fb5a3ee722bdc59e568f18f48a101c08959ac04ede1459188bc375951d0"
+    },
+    {
+      "name": "rail507.txt",
+      "bytes": 1934527,
+      "sha256": "552296fe18f45d3077536f0fdc35c0fd355a5c2036e24954191f73af6a2b5bd1"
+    },
+    {
+      "name": "rail516.txt",
+      "bytes": 1412110,
+      "sha256": "b12e088764cc514df463ae888f6f3b8c58b8caf74ec875e20dd20093f4ae5fd7"
+    },
+    {
+      "name": "rail582.txt",
+      "bytes": 1897663,
+      "sha256": "870db91f8217fc8defb7a95b642791975e56aba736741b210df8642890df385b"
+    }
+  ]
+}

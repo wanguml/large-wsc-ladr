@@ -1,0 +1,49 @@
+{
+  "protocol_id": "large-wsc-final-cover-llm-v1",
+  "created_date": "2026-11-21",
+  "status": "prospective-after-block-scale-development",
+  "objective": "improve the lightest verified full cover within an additional 600-second refinement phase, with results recorded at 300 and 600 seconds",
+  "phase_one_seconds": 300,
+  "refinement_seconds": 600,
+  "total_seconds_from_original_start": 900,
+  "llm_latency_counts_against_refinement_seconds": true,
+  "prompt_preparation_counts_against_refinement_seconds": true,
+  "threads": 4,
+  "master_pool_size": 100000,
+  "repair_pool_size": 100000,
+  "neighborhoods_per_response": 3,
+  "neighborhood_seconds": 180,
+  "minimum_destroy_fraction": 0.45,
+  "maximum_destroy_fraction": 0.75,
+  "classical_destroy_fraction": 0.70,
+  "instances": [
+    {
+      "name": "rail2536",
+      "incumbent": "experiments/results/large_wsc_deadline_v1/rail2536_master_t300.json",
+      "incumbent_weight": 692,
+      "lp_result": "experiments/results/railway_full_lp/rail2536_colgen_t180.json",
+      "blocks": "experiments/results/large_wsc_adaptive_blocks_control_e512/rail2536/result.json"
+    },
+    {
+      "name": "rail2586",
+      "incumbent": "experiments/results/large_wsc_deadline_v1/rail2586_classical_large_lns_seed1_t300.json",
+      "incumbent_weight": 972,
+      "lp_result": "experiments/results/railway_full_lp/rail2586_colgen_t180.json",
+      "blocks": "experiments/results/large_wsc_adaptive_blocks_e512_panel/rail2586/result.json"
+    },
+    {
+      "name": "rail4284",
+      "incumbent": "experiments/results/large_wsc_deadline_v1/rail4284_classical_large_lns_seed1_t300.json",
+      "incumbent_weight": 1094,
+      "lp_result": "experiments/results/railway_full_lp/rail4284_colgen_t180.json",
+      "blocks": "experiments/results/large_wsc_adaptive_blocks_e512_panel/rail4284/result.json"
+    },
+    {
+      "name": "rail4872",
+      "incumbent": "experiments/results/large_wsc_deadline_v1/rail4872_master_t300.json",
+      "incumbent_weight": 1557,
+      "lp_result": "experiments/results/railway_full_lp/rail4872_colgen_t180.json",
+      "blocks": "experiments/results/large_wsc_adaptive_blocks_e512_panel/rail4872/result.json"
+    }
+  ]
+}

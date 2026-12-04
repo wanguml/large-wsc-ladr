@@ -1,0 +1,100 @@
+{
+  "protocol_id": "large-wsc-rail2586-n256-v1",
+  "instance": "rail2586",
+  "baseline_complete": true,
+  "attempts": [
+    {
+      "repetition": 1,
+      "record_saved": true,
+      "response_saved": true,
+      "evaluated": true,
+      "wall_seconds": 41.86661829147488,
+      "reported_cost_usd": 0.2596858,
+      "assembled_weight": 1106.0
+    },
+    {
+      "repetition": 2,
+      "record_saved": true,
+      "response_saved": true,
+      "evaluated": true,
+      "wall_seconds": 45.87905850075185,
+      "reported_cost_usd": 0.106665,
+      "assembled_weight": 1108.0
+    },
+    {
+      "repetition": 3,
+      "record_saved": true,
+      "response_saved": true,
+      "evaluated": true,
+      "wall_seconds": 45.50075116753578,
+      "reported_cost_usd": 0.107485,
+      "assembled_weight": 1103.0
+    }
+  ],
+  "block_statistics": {
+    "block_count": 176,
+    "min_elements": 1,
+    "max_elements": 256,
+    "mean_elements": 14.693181818181818,
+    "blocks_over_32_elements": 21,
+    "max_raw_candidates": 75000,
+    "max_local_pool": 25000
+  },
+  "all_attempts_evaluated": true,
+  "call_accounting": {
+    "saved_attempts": 3,
+    "total_wall_seconds": 133.2464279597625,
+    "reported_cost_usd": 0.47383580000000003,
+    "cost_complete": true
+  },
+  "initial_weight": 1108.0,
+  "selection": {
+    "repetition": 3,
+    "path": "./experiments/results/large_wsc_rail2586_n256_v1/refined/r03/rail2586/result.json",
+    "assembled_weight": 1103.0,
+    "result_sha256": "0e8eafa550d1e6f0831627bae0ea05d7e2c5ca1a6720eabc61369db878340571"
+  },
+  "downstream": {
+    "original": {
+      "weight_at_10_minutes": 1003.0,
+      "discovery_seconds": 205.30094437487423,
+      "terminal_weight": 1003.0,
+      "elapsed_seconds": 601.3565139174461,
+      "reused_original": false
+    },
+    "refined": {
+      "weight_at_10_minutes": 981.0,
+      "discovery_seconds": 71.67017816659063,
+      "terminal_weight": 981.0,
+      "elapsed_seconds": 603.5940067498013,
+      "reused_original": false
+    }
+  },
+  "historical_n32_comparison": [
+    {
+      "instance": "rail2586",
+      "method": "reverse-hybrid",
+      "original_start": 1075.0,
+      "refined_start": 1068.0,
+      "original_final": 1000.0,
+      "refined_final": 986.0,
+      "comparison_cutoff_seconds": 600.0,
+      "original_terminal": 1000.0,
+      "refined_terminal": 986.0,
+      "original_terminal_discovery_seconds": 205.13644012529403,
+      "refined_terminal_discovery_seconds": 451.3936373339966,
+      "refined_advantage": 14.0,
+      "winner": "refined",
+      "terminal_refined_advantage": 14.0,
+      "terminal_winner": "refined",
+      "llm_latency_seconds": 218.38981020916253,
+      "llm_cost_usd": 0.6634054,
+      "original_local_budget_seconds": 600.0,
+      "refined_local_budget_seconds": 600.0,
+      "original_elapsed_seconds": 602.2853360828012,
+      "refined_elapsed_seconds_including_llm": 818.6756521258503,
+      "safeguarded_final": 986.0
+    }
+  ],
+  "timing_note": "Ten minutes matches local continuation only. Report all call and local evaluation costs separately. stage_timings.json records newly orchestrated stages; imported/resumed preparation time is not inferred. The saved LP runtime is a separately charged prerequisite, not a new solve in this experiment."
+}
